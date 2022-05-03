@@ -1,7 +1,9 @@
 Welcome to the RevMines-A wiki!
 # Start
 1. Open RevMines.zip 
+
 2. Drag and drop the following jar files into the `/plugins` directory:
+
   RevMines 
   - RevWorldEditGuardApiOld***
 	- ***ONLY USE THIS if your server runs on **versions 1.8 - 1.14**
@@ -9,14 +11,19 @@ Welcome to the RevMines-A wiki!
   - RevWorldEditGuardApiNew
 	- Use this if your server runs on **versions 1.14 - 1.16**
 	- You must use **worldedit-bukkit-7.2.6** and **worldguard-bukkit-7.0.5** for this to work!  
+
 3. Restart the server
+
 - Get your license key by opening a ticket in our [Discord server](discord.gg/dUWt9PEht7)
 - open `/plugins/RevMines/Config.yml` 
 - Add the license key
 # Create Mines
  1 first press F3 + G : Toggles visibility of the chunk borders around the player
+
  2 your mine must be in less chunks as you can 
+
  3 so you must try your best to make the mind from chunk border to chunk border
+
  4 select the first location with world edit
   ![image](https://user-images.githubusercontent.com/25089437/166574496-1235b1d4-7571-4acb-bd75-414bbf57dabc.png)
   and 2s location like this
@@ -27,7 +34,9 @@ Welcome to the RevMines-A wiki!
  5 it's better for you to make deeper mines then bigger mines  the plugin will perform a lot better (Y0 to Y256)
 
  6 create region using worldguard 
- 7 very important to restart here server so create all the region first then resetart
+
+ 7 very important to restart here server so create all the region first then restart
+
  8 very important to follow this instructions
   - make sure distance between mines or at least 1000+ blocks
 
