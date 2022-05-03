@@ -30,6 +30,7 @@ Welcome to the RevMines-A wiki!
  7 very important to restart here server so create all the region first then resetart
  8 very important to follow this instructions
   - make sure distance between mines or at least 1000+ blocks
+
  9 execute in game /RevMines Create Region <Region : name of world guard Region> 
  10 execute in game /RevMines setSpawn Region <set players teleport location>
   - you must set the spawn outside the chunks of the mine 
