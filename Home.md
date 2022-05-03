@@ -32,6 +32,8 @@ Welcome to the RevMines-A wiki!
   - make sure distance between mines or at least 1000+ blocks
  9 execute in game /RevMines Create Region <Region : name of world guard Region> 
  10 execute in game /RevMines setSpawn Region <set players teleport location>
+  - you must set the spawn outside the chunks of the mine 
+    and at least 20 blocks away from the mine
  11 get blocks id for Mines.yml to setup which blocks should mine have 
   - to do that use /RevMines Block ID Data <how the blocks id to use on config>
   - example  /RevMines Block 95 4 
